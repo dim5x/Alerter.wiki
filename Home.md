@@ -1,1 +1,1 @@
-Welcome to the PyNetHomeInvaderAlerter wiki!
+Что убрать из requirements.txt при подготовке к релизу - coverage - нужно только нам при тестировании.
